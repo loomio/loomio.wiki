@@ -77,10 +77,10 @@ Make sure you have either joined/ created a language (and have a Transifex accou
 (d) save
 [![image](https://cloud.githubusercontent.com/assets/2665886/4144302/df681dd6-33dc-11e4-9ff6-a6589c630631.png)](https://cloud.githubusercontent.com/assets/2665886/4144302/df681dd6-33dc-11e4-9ff6-a6589c630631.png)
 
-note: make sure that anything in between {{ }} or < > are added to the right place in the translated text. The words in between don't need translation.
-For example - Closed {{time}}. the word 'Close' need translation but {{time}} doesn't, although it needs to be place in the text.
-Or in this case:  In reply to <strong>{{name}}</strong>: the text 'In reply to' needs translation but <strong>{{name}}</strong> not.
-In here: When you’re ready, <strong>invite people</strong> in. The <strong> doesn't need translation but 'invite people' does!
+<strong>note</strong>: make sure that anything in between {{ }} or < > are added to the right place in the translated text. The words in between don't need translation.
+For example: Closed {{time}}. the word 'Close' need translation but '{{time}}' doesn't, although it needs to be place in the text.
+Or in this case:  In reply to '<strong>{{name}}</strong>': the text 'In reply to' needs translation but '<strong>{{name}}</strong>' does not.
+In here: When you’re ready, '<strong>invite people</strong>' in. The '<strong>' doesn't need translation but 'invite people' does!
 
 ### + more advanced translation
 
