@@ -43,14 +43,20 @@ Your Ruby version is 1.9.3, but your Gemfile specified 2.3.0
 $ sudo apt-add-repository ppa:brightbox/ruby-ng
 $ sudo apt-get update
 Install the package:
-$ sudo apt-get install ruby2.3 ruby2.3-dev
+`$ sudo apt-get install ruby2.3 ruby2.3-dev`
 
-ca@A:/media/dat/loomio/loomio$ ruby2.3 -v
-ruby 2.3.0p0 (2015-12-25 revision 53290) [x86_64-linux-gnu]
+`ca@A:/media/dat/loomio/loomio$ ruby2.3 -v`
+`ruby 2.3.0p0 (2015-12-25 revision 53290) [x86_64-linux-gnu]`
 
-ca@A:/media/dat/loomio/loomio$ **sudo** bundle install
+
+`ca@A:/media/dat/loomio/loomio$ sudo gem install nokogiri -v '1.6.6.2'`
+`ca@A:/media/dat/loomio/loomio$ **sudo** bundle install`
+
 (it will take several minuts)
 
+
+Follow as specificated here
+https://docs.omniref.com/github/loomio/loomio/1.4.0
 
 
 
