@@ -115,7 +115,7 @@ We are currently working with the community to figure out how best to support te
 We deploy language updates at least once a week. <br/>
 Watch [twitter @loomio #translation](https://twitter.com/search?f=realtime&q=%40loomio%20%23translation) for updates.
 
-If you would like to see translations up faster, please tweet us or email [Mix](mailto:translations@loomio.org)
+If you would like to see translations up faster, please tweet us or email [Nati](mailto:nati@loomio.org)
 
 ### + overview of whole translation process
 
